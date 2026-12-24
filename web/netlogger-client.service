@@ -1,0 +1,15 @@
+[Unit]
+Description=Netlogger Client for the private tailnet
+StartLimitIntervalSec=0
+
+[Service]
+WorkingDirectory=%h/projects/netlogger-client/web
+ExecStart=%h/.bun/bin/bun server.ts
+Environment=TAILNET=1 PORT=8787 NETLOGGER_FIXTURES=0
+Restart=on-failure
+RestartSec=15s
+NoNewPrivileges=yes
+UMask=0077
+
+[Install]
+WantedBy=default.target
