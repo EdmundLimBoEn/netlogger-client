@@ -1,0 +1,29 @@
+{
+  "kind": "monitors",
+  "responseCode": 200,
+  "error": null,
+  "warnings": [],
+  "createdAtUtc": "2026-12-25T00:10:00Z",
+  "monitors": {
+    "serverName": "TESTSRV1",
+    "netName": "Synthetic Evening Net",
+    "monitorCount": 3,
+    "monitors": [
+      {
+        "callsign": "ZZ7GGG-GINA - v0.0W",
+        "stationCall": "ZZ7GGG",
+        "lastUpdateAt": null
+      },
+      {
+        "callsign": "ZZ8HHH-HANK - v0.0M",
+        "stationCall": "ZZ8HHH",
+        "lastUpdateAt": "2026-12-24T23:58:48Z"
+      },
+      {
+        "callsign": "ZZ9III - v0.0W",
+        "stationCall": "ZZ9III",
+        "lastUpdateAt": "2026-12-25T00:01:02Z"
+      }
+    ]
+  }
+}

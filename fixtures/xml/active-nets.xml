@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<NetLoggerXML>
+<Header>
+<CreationDateUTC>Fri 12/25/2026 00:10:00</CreationDateUTC>
+<Copyright>Synthetic fixture</Copyright>
+<APIVersion>1.3.5</APIVersion>
+<TimeZone>UTC</TimeZone>
+<Warning>Synthetic header warning for developer logs</Warning>
+</Header>
+<ServerList>
+<ResponseCode>200 OK</ResponseCode>
+<Server>
+<ServerName>TESTSRV1</ServerName>
+<ServerActiveNetCount>3</ServerActiveNetCount>
+<Net>
+<NetName>Synthetic Evening Net</NetName>
+<AltNetName>Synthetic Evening Net</AltNetName>
+<Frequency>3.964.20</Frequency>
+<Logger>ZZ1AAA - v0.0</Logger>
+<NetControl>ZZ1AAA</NetControl>
+<Date>2026-12-24 23:05:00</Date>
+<Mode>SSB</Mode>
+<Band>80m</Band>
+<SubscriberCount>12</SubscriberCount>
+<FutureField>ignored</FutureField>
+</Net>
+<Net>
+<Band>6m</Band>
+<NetName>Synthetic Six Metre Net</NetName>
+<Frequency>50241</Frequency>
+<Mode>USB</Mode>
+<NetControl></NetControl>
+<Logger>ZZ2BBB - v0.0</Logger>
+<Date>2026-12-24 23:40:00</Date>
+<SubscriberCount>3</SubscriberCount>
+</Net>
+<Net>
+<NetName>Synthetic CW Practice</NetName>
+<AltNetName>Synthetic CW Practice (renamed)</AltNetName>
+<Frequency>7.035 MHz</Frequency>
+<Logger>ZZ3CCC - v0.0</Logger>
+<NetControl>ZZ3CCC</NetControl>
+<Date>2026-12-25 00:00:00</Date>
+<Mode>CW</Mode>
+<Band>40m</Band>
+<SubscriberCount>5</SubscriberCount>
+</Net>
+</Server>
+<Server>
+<ServerName>TESTSRV2</ServerName>
+<Net>
+<NetName>Synthetic VHF Net</NetName>
+<Frequency>146.68</Frequency>
+<Logger>ZZ4DDD - v0.0</Logger>
+<NetControl>ZZ4DDD</NetControl>
+<Date>2026-12-24 22:30:00</Date>
+<Mode>FM</Mode>
+<Band>2m</Band>
+<SubscriberCount>0</SubscriberCount>
+</Net>
+</Server>
+<Server>
+<ServerName>TESTSRV3</ServerName>
+</Server>
+</ServerList>
+</NetLoggerXML>

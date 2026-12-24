@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<NetLoggerXML>
+<Header>
+<CreationDateUTC>Fri 12/25/2026 00:10:00</CreationDateUTC>
+<Copyright>Synthetic fixture</Copyright>
+<APIVersion>1.3.5</APIVersion>
+<TimeZone>UTC</TimeZone>
+</Header>
+<MonitorList>
+<ServerName>TESTSRV1</ServerName>
+<NetName>Synthetic Evening Net</NetName>
+<ResponseCode>200 OK</ResponseCode>
+<MonitorCount>3</MonitorCount>
+<Monitor>
+<Callsign>ZZ7GGG-GINA - v0.0W</Callsign>
+<lastupdate>0000-00-00 00:00:00</lastupdate>
+</Monitor>
+<Monitor>
+<Callsign>ZZ8HHH-HANK - v0.0M</Callsign>
+<lastupdate>2026-12-24 23:58:48</lastupdate>
+</Monitor>
+<Monitor>
+<Callsign>ZZ9III - v0.0W</Callsign>
+<lastupdate>2026-12-25 00:01:02</lastupdate>
+</Monitor>
+</MonitorList>
+</NetLoggerXML>

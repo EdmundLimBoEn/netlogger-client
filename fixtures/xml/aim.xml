@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<NetLoggerXML>
+<Header>
+<CreationDateUTC>Fri 12/25/2026 00:10:00</CreationDateUTC>
+<Copyright>Synthetic fixture</Copyright>
+<APIVersion>1.3.5</APIVersion>
+<TimeZone>UTC</TimeZone>
+</Header>
+<AIMTranscript>
+<ServerName>TESTSRV1</ServerName>
+<NetName>Synthetic Evening Net</NetName>
+<AIMRequestedId>-100</AIMRequestedId>
+<ResponseCode>200 OK</ResponseCode>
+<AIMMessageCount>3</AIMMessageCount>
+<AIMEntry>
+<id>900001</id>
+<Callsign>ZZ1AAA-JOE</Callsign>
+<Message>Welcome to the synthetic net, Björn</Message>
+<aim_time>2026-12-24 23:10:00</aim_time>
+<IP_ADDR>192.0.2.10</IP_ADDR>
+</AIMEntry>
+<AIMEntry>
+<id>900002</id>
+<Callsign>ZZ2BBB</Callsign>
+<Message>Check in please &amp; stand by</Message>
+<aim_time>2026-12-24 23:12:30</aim_time>
+<IP_ADDR>192.0.2.11</IP_ADDR>
+</AIMEntry>
+<AIMEntry>
+<id>900003</id>
+<Callsign>K0EDL</Callsign>
+<Message>Listening from Singapore</Message>
+<aim_time>2026-12-24 23:15:00</aim_time>
+<IP_ADDR>192.0.2.12</IP_ADDR>
+</AIMEntry>
+<AIMNextRequestID>900003</AIMNextRequestID>
+</AIMTranscript>
+</NetLoggerXML>

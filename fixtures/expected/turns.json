@@ -1,0 +1,41 @@
+{
+  "note": "Turn detection cases over fixtures/xml/checkins.xml (pointer 2 = ZZ2BBB). stationsAhead counts check-ins between the pointer and the user, not counting the pointer.",
+  "cases": [
+    {
+      "userCall": "ZZ2BBB",
+      "state": "your_turn",
+      "stationsAhead": 0
+    },
+    {
+      "userCall": "k0edl",
+      "state": "next",
+      "stationsAhead": 0
+    },
+    {
+      "userCall": "ZZ5EEE",
+      "state": "waiting",
+      "stationsAhead": 1
+    },
+    {
+      "userCall": "ZZ6FFF",
+      "state": "waiting",
+      "stationsAhead": 2
+    },
+    {
+      "userCall": "ZZ1AAA",
+      "state": "passed",
+      "stationsAhead": null
+    },
+    {
+      "userCall": "ZZ0ZZZ",
+      "state": "not_checked_in",
+      "stationsAhead": null
+    },
+    {
+      "userCall": "",
+      "state": "unknown",
+      "stationsAhead": null
+    }
+  ],
+  "closedNet": "fixtures/xml/checkins-closed.xml: no turn alert"
+}

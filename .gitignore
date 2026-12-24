@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.env
+*.log
+.DS_Store
+live-samples/

@@ -1,0 +1,13 @@
+{
+  "kind": "aim",
+  "responseCode": 404,
+  "error": null,
+  "warnings": [],
+  "createdAtUtc": "2026-12-25T00:10:00Z",
+  "aim": {
+    "serverName": "TESTSRV1",
+    "netName": "Synthetic Evening Net",
+    "nextRequestId": "900003",
+    "messages": []
+  }
+}

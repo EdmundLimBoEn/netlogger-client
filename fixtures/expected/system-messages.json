@@ -1,0 +1,27 @@
+{
+  "kind": "systemMessages",
+  "responseCode": 200,
+  "error": null,
+  "warnings": [],
+  "createdAtUtc": "2026-12-25T00:10:00Z",
+  "systemMessages": [
+    {
+      "id": "17",
+      "postedBy": "Admin",
+      "postedAt": "2026-12-01T00:00:00Z",
+      "netControlOnly": true,
+      "expiresAt": "2034-12-31T00:00:00Z",
+      "target": "",
+      "text": "Older synthetic notice"
+    },
+    {
+      "id": "18",
+      "postedBy": "Admin",
+      "postedAt": "2026-12-20T03:54:49Z",
+      "netControlOnly": false,
+      "expiresAt": "2034-12-31T00:00:00Z",
+      "target": "",
+      "text": "Maintenance <b>Sunday</b>. See <a href=\"https://example.org/status\">status</a>.bad link"
+    }
+  ]
+}

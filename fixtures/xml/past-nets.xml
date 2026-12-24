@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<NetLoggerXML>
+<Header>
+<CreationDateUTC>Fri 12/25/2026 00:10:00</CreationDateUTC>
+<Copyright>Synthetic fixture</Copyright>
+<APIVersion>1.3.5</APIVersion>
+<TimeZone>UTC</TimeZone>
+</Header>
+<ServerList>
+<ResponseCode>200 OK</ResponseCode>
+<Server>
+<ServerName>TESTSRV1</ServerName>
+<Net>
+<NetName>Synthetic Morning Net</NetName>
+<AltNetName>Synthetic Morning Net</AltNetName>
+<Frequency>3.916 MHz</Frequency>
+<Logger>ZZ1AAA - v0.0</Logger>
+<NetControl>ZZ2BBB</NetControl>
+<Date>2026-12-24 01:00:00</Date>
+<Mode>SSB</Mode>
+<Band>80m</Band>
+<SubscriberCount>0</SubscriberCount>
+<NetID>500001</NetID>
+<AIM>Y</AIM>
+<UpdateInterval>15000</UpdateInterval>
+<srcIP>192.0.2.20</srcIP>
+<LastActivity>2026-12-24 02:10:00</LastActivity>
+<ClosedAt>2026-12-24 02:15:00</ClosedAt>
+<Assassinated>N</Assassinated>
+</Net>
+<Net>
+<NetName>Synthetic Evening Net</NetName>
+<Frequency>3.964.20</Frequency>
+<Logger>ZZ1AAA - v0.0</Logger>
+<NetControl></NetControl>
+<Date>2026-12-23 23:00:00</Date>
+<Mode>SSB</Mode>
+<Band>80m</Band>
+<NetID>500002</NetID>
+<AIM>N</AIM>
+<srcIP>192.0.2.21</srcIP>
+<ClosedAt>2026-12-24 00:30:00</ClosedAt>
+</Net>
+</Server>
+</ServerList>
+</NetLoggerXML>

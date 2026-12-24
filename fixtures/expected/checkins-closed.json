@@ -1,0 +1,7 @@
+{
+  "kind": "error",
+  "responseCode": 404,
+  "error": "Not a Valid ServerName --> TESTSRV1 or NetName --> Synthetic Evening Net",
+  "warnings": [],
+  "createdAtUtc": "2026-12-25T00:10:00Z"
+}

@@ -1,0 +1,32 @@
+{
+  "kind": "aim",
+  "responseCode": 200,
+  "error": null,
+  "warnings": [],
+  "createdAtUtc": "2026-12-25T00:10:00Z",
+  "aim": {
+    "serverName": "TESTSRV1",
+    "netName": "Synthetic Evening Net",
+    "nextRequestId": "900003",
+    "messages": [
+      {
+        "id": "900001",
+        "callsign": "ZZ1AAA-JOE",
+        "message": "Welcome to the synthetic net, Björn",
+        "sentAt": "2026-12-24T23:10:00Z"
+      },
+      {
+        "id": "900002",
+        "callsign": "ZZ2BBB",
+        "message": "Check in please & stand by",
+        "sentAt": "2026-12-24T23:12:30Z"
+      },
+      {
+        "id": "900003",
+        "callsign": "K0EDL",
+        "message": "Listening from Singapore",
+        "sentAt": "2026-12-24T23:15:00Z"
+      }
+    ]
+  }
+}

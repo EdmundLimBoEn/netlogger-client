@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<NetLoggerXML>
+<Header>
+<CreationDateUTC>Fri 12/25/2026 00:10:00</CreationDateUTC>
+<Copyright>Synthetic fixture</Copyright>
+<APIVersion>1.3.5</APIVersion>
+<TimeZone>UTC</TimeZone>
+</Header>
+<MessageList>
+<ResponseCode>200 OK</ResponseCode>
+<Message>
+<id>18</id>
+<PostedBy>Admin</PostedBy>
+<DatePosted>2026-12-20 03:54:49</DatePosted>
+<IsForNetControlOnly>0</IsForNetControlOnly>
+<Expires>2034-12-31 00:00:00</Expires>
+<Target/>
+<MessageText>Maintenance <b>Sunday</b>. See <a href="https://example.org/status">status</a>.<script>alert(1)</script><img src=x onerror="alert(2)"><a href="javascript:alert(3)">bad link</a></MessageText>
+</Message>
+<Message>
+<id>17</id>
+<PostedBy>Admin</PostedBy>
+<DatePosted>2026-12-01 00:00:00</DatePosted>
+<IsForNetControlOnly>1</IsForNetControlOnly>
+<Expires>2034-12-31 00:00:00</Expires>
+<Target/>
+<MessageText>Older synthetic notice</MessageText>
+</Message>
+</MessageList>
+</NetLoggerXML>

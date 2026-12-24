@@ -1,0 +1,47 @@
+{
+  "kind": "pastNets",
+  "responseCode": 200,
+  "error": null,
+  "warnings": [],
+  "createdAtUtc": "2026-12-25T00:10:00Z",
+  "nets": [
+    {
+      "altNetName": "Synthetic Morning Net",
+      "logger": "ZZ1AAA - v0.0",
+      "netControl": "ZZ2BBB",
+      "monitoringCount": 0,
+      "serverName": "TESTSRV1",
+      "netName": "Synthetic Morning Net",
+      "frequency": "3.916 MHz",
+      "frequencyMHz": 3.916,
+      "band": "80m",
+      "adifBand": "80m",
+      "mode": "SSB",
+      "openedAt": "2026-12-24T01:00:00Z",
+      "displayName": "Synthetic Morning Net",
+      "netId": "500001",
+      "closedAt": "2026-12-24T02:15:00Z",
+      "lastActivityAt": "2026-12-24T02:10:00Z",
+      "aimEnabled": true
+    },
+    {
+      "altNetName": null,
+      "logger": "ZZ1AAA - v0.0",
+      "netControl": "",
+      "monitoringCount": null,
+      "serverName": "TESTSRV1",
+      "netName": "Synthetic Evening Net",
+      "frequency": "3.964.20",
+      "frequencyMHz": null,
+      "band": "80m",
+      "adifBand": "80m",
+      "mode": "SSB",
+      "openedAt": "2026-12-23T23:00:00Z",
+      "displayName": "Synthetic Evening Net",
+      "netId": "500002",
+      "closedAt": "2026-12-24T00:30:00Z",
+      "lastActivityAt": null,
+      "aimEnabled": false
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/EdmundLimBoEn/netlogger-client/contract/schema.json",
+  "title": "Netlogger Client shared contract v1",
+  "$defs": {
+    "state": {
+      "enum": [
+        "ok",
+        "empty",
+        "loading",
+        "offline",
+        "stale",
+        "rate_limited",
+        "captcha_blocked",
+        "error",
+        "closed"
+      ]
+    },
+    "envelope": {
+      "type": "object",
+      "required": [
+        "state",
+        "fetchedAt",
+        "ageSeconds",
+        "data"
+      ],
+      "properties": {
+        "state": {
+          "$ref": "#/$defs/state"
+        },
+        "fetchedAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ageSeconds": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "retryAfterSeconds": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "data": {}
+      }
+    },
+    "net": {
+      "type": "object",
+      "required": [
+        "serverName",
+        "netName",
+        "displayName",
+        "frequency",
+        "frequencyMHz",
+        "band",
+        "adifBand",
+        "mode",
+        "netControl",
+        "openedAt",
+        "monitoringCount"
+      ],
+      "properties": {
+        "serverName": {
+          "type": "string"
+        },
+        "netName": {
+          "type": "string"
+        },
+        "altNetName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "displayName": {
+          "type": "string"
+        },
+        "frequency": {
+          "type": "string"
+        },
+        "frequencyMHz": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "band": {
+          "type": "string"
+        },
+        "adifBand": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "mode": {
+          "type": "string"
+        },
+        "logger": {
+          "type": "string"
+        },
+        "netControl": {
+          "type": "string"
+        },
+        "openedAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "monitoringCount": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "netId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "closedAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "lastActivityAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "aimEnabled": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      }
+    },
+    "checkin": {
+      "type": "object",
+      "required": [
+        "serialNo",
+        "callsign",
+        "isCurrent"
+      ],
+      "properties": {
+        "serialNo": {
+          "type": "string"
+        },
+        "callsign": {
+          "type": "string"
+        },
+        "state": {
+          "type": "string"
+        },
+        "remarks": {
+          "type": "string"
+        },
+        "qslInfo": {
+          "type": "string"
+        },
+        "cityCountry": {
+          "type": "string"
+        },
+        "firstName": {
+          "type": "string"
+        },
+        "preferredName": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "county": {
+          "type": "string"
+        },
+        "grid": {
+          "type": "string"
+        },
+        "memberId": {
+          "type": "string"
+        },
+        "country": {
+          "type": "string"
+        },
+        "dxcc": {
+          "type": "string"
+        },
+        "isCurrent": {
+          "type": "boolean"
+        }
+      },
+      "not": {
+        "anyOf": [
+          {
+            "required": [
+              "street"
+            ]
+          },
+          {
+            "required": [
+              "zip"
+            ]
+          },
+          {
+            "required": [
+              "Street"
+            ]
+          },
+          {
+            "required": [
+              "Zip"
+            ]
+          }
+        ]
+      }
+    },
+    "checkinList": {
+      "type": "object",
+      "required": [
+        "serverName",
+        "netName",
+        "pointer",
+        "checkins"
+      ],
+      "properties": {
+        "serverName": {
+          "type": "string"
+        },
+        "netName": {
+          "type": "string"
+        },
+        "checkinCount": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "pointer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "checkins": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/checkin"
+          }
+        }
+      }
+    },
+    "aimMessage": {
+      "type": "object",
+      "required": [
+        "id",
+        "callsign",
+        "message",
+        "sentAt"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "callsign": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "sentAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "aimTranscript": {
+      "type": "object",
+      "required": [
+        "serverName",
+        "netName",
+        "nextRequestId",
+        "messages"
+      ],
+      "properties": {
+        "serverName": {
+          "type": "string"
+        },
+        "netName": {
+          "type": "string"
+        },
+        "nextRequestId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "messages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/aimMessage"
+          }
+        }
+      }
+    },
+    "monitor": {
+      "type": "object",
+      "required": [
+        "callsign",
+        "stationCall",
+        "lastUpdateAt"
+      ],
+      "properties": {
+        "callsign": {
+          "type": "string"
+        },
+        "stationCall": {
+          "type": "string"
+        },
+        "lastUpdateAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "monitorList": {
+      "type": "object",
+      "required": [
+        "monitors"
+      ],
+      "properties": {
+        "serverName": {
+          "type": "string"
+        },
+        "netName": {
+          "type": "string"
+        },
+        "monitorCount": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "monitors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/monitor"
+          }
+        }
+      }
+    },
+    "systemMessage": {
+      "type": "object",
+      "required": [
+        "id",
+        "text"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "postedBy": {
+          "type": "string"
+        },
+        "postedAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "netControlOnly": {
+          "type": "boolean"
+        },
+        "expiresAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "target": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        }
+      }
+    },
+    "turn": {
+      "enum": [
+        "your_turn",
+        "next",
+        "waiting",
+        "passed",
+        "not_checked_in",
+        "unknown"
+      ]
+    },
+    "logEntry": {
+      "type": "object",
+      "required": [
+        "id",
+        "callsign",
+        "startedAtUtc"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "callsign": {
+          "type": "string"
+        },
+        "startedAtUtc": {
+          "type": "string"
+        },
+        "band": {
+          "type": "string"
+        },
+        "frequency": {
+          "type": "string"
+        },
+        "frequencyMHz": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "mode": {
+          "type": "string"
+        },
+        "rstSent": {
+          "type": "string"
+        },
+        "rstReceived": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "grid": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        },
+        "netName": {
+          "type": "string"
+        },
+        "createdAt": {
+          "type": "string"
+        },
+        "updatedAt": {
+          "type": "string"
+        }
+      }
+    },
+    "parsed": {
+      "type": "object",
+      "required": [
+        "kind",
+        "responseCode",
+        "warnings"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "activeNets",
+            "pastNets",
+            "checkins",
+            "pastCheckins",
+            "aim",
+            "monitors",
+            "systemMessages",
+            "error"
+          ]
+        },
+        "responseCode": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "error": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "createdAtUtc": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "nets": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/net"
+          }
+        },
+        "checkinList": {
+          "$ref": "#/$defs/checkinList"
+        },
+        "aim": {
+          "$ref": "#/$defs/aimTranscript"
+        },
+        "monitors": {
+          "$ref": "#/$defs/monitorList"
+        },
+        "systemMessages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/systemMessage"
+          }
+        }
+      }
+    }
+  },
+  "$ref": "#/$defs/parsed"
+}

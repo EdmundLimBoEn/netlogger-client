@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<NetLoggerXML>
+<Header>
+<CreationDateUTC>Fri 12/25/2026 00:10:00</CreationDateUTC>
+<Copyright>Synthetic fixture</Copyright>
+<APIVersion>1.3.5</APIVersion>
+<TimeZone>UTC</TimeZone>
+</Header>
+<CheckinList>
+< ServerName >TESTSRV1</ServerName>
+<NetName>Synthetic Morning Net</NetName>
+<ResponseCode>200 OK</ResponseCode>
+<CheckinCount>5</CheckinCount>
+<Checkin>
+<SerialNo>1</SerialNo>
+<Callsign>ZZ1AAA</Callsign>
+<State>XX</State>
+<Remarks>Net control</Remarks>
+<QSLInfo>LOTW</QSLInfo>
+<CityCountry>Exampletown</CityCountry>
+<FirstName>José</FirstName>
+<Status></Status>
+<County>Example</County>
+<Grid>FN31</Grid>
+<Street>1 Synthetic Street</Street>
+<Zip>00001</Zip>
+<MemberID>1001</MemberID>
+<Country>Testland</Country>
+<DXCC>0</DXCC>
+<PreferredName>Joe</PreferredName>
+</Checkin>
+<Checkin>
+<Grid>JO22</Grid>
+<SerialNo>2</SerialNo>
+<Callsign>ZZ2BBB</Callsign>
+<FirstName>Björn</FirstName>
+<State></State>
+<Remarks>relay</Remarks>
+<Street>2 Synthetic Avenue</Street>
+<Zip>00002</Zip>
+<CityCountry>Samplestead</CityCountry>
+</Checkin>
+<Checkin>
+<SerialNo>3</SerialNo>
+<Callsign>K0EDL</Callsign>
+<FirstName>Edmund</FirstName>
+<Grid>OJ11</Grid>
+<Remarks></Remarks>
+<Street>3 Synthetic Road</Street>
+<Zip>00003</Zip>
+<UnknownCheckinNode>ignored</UnknownCheckinNode>
+</Checkin>
+<Checkin>
+<SerialNo>4</SerialNo>
+<Callsign>ZZ5EEE/P</Callsign>
+<FirstName></FirstName>
+<Grid></Grid>
+<Status>OUT</Status>
+</Checkin>
+<Checkin>
+<SerialNo>5</SerialNo>
+<Callsign>ZZ6FFF</Callsign>
+<Grid>JN</Grid>
+<Remarks>short grid is invalid</Remarks>
+</Checkin>
+</CheckinList>
+</NetLoggerXML>

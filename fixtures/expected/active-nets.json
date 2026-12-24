@@ -1,0 +1,71 @@
+{
+  "kind": "activeNets",
+  "responseCode": 200,
+  "error": null,
+  "warnings": [
+    "Synthetic header warning for developer logs"
+  ],
+  "createdAtUtc": "2026-12-25T00:10:00Z",
+  "nets": [
+    {
+      "altNetName": "Synthetic Evening Net",
+      "logger": "ZZ1AAA - v0.0",
+      "netControl": "ZZ1AAA",
+      "monitoringCount": 12,
+      "serverName": "TESTSRV1",
+      "netName": "Synthetic Evening Net",
+      "frequency": "3.964.20",
+      "frequencyMHz": null,
+      "band": "80m",
+      "adifBand": "80m",
+      "mode": "SSB",
+      "openedAt": "2026-12-24T23:05:00Z",
+      "displayName": "Synthetic Evening Net"
+    },
+    {
+      "altNetName": null,
+      "logger": "ZZ2BBB - v0.0",
+      "netControl": "",
+      "monitoringCount": 3,
+      "serverName": "TESTSRV1",
+      "netName": "Synthetic Six Metre Net",
+      "frequency": "50241",
+      "frequencyMHz": null,
+      "band": "6m",
+      "adifBand": "6m",
+      "mode": "USB",
+      "openedAt": "2026-12-24T23:40:00Z",
+      "displayName": "Synthetic Six Metre Net"
+    },
+    {
+      "altNetName": "Synthetic CW Practice (renamed)",
+      "logger": "ZZ3CCC - v0.0",
+      "netControl": "ZZ3CCC",
+      "monitoringCount": 5,
+      "serverName": "TESTSRV1",
+      "netName": "Synthetic CW Practice",
+      "frequency": "7.035 MHz",
+      "frequencyMHz": 7.035,
+      "band": "40m",
+      "adifBand": "40m",
+      "mode": "CW",
+      "openedAt": "2026-12-25T00:00:00Z",
+      "displayName": "Synthetic CW Practice (renamed)"
+    },
+    {
+      "altNetName": null,
+      "logger": "ZZ4DDD - v0.0",
+      "netControl": "ZZ4DDD",
+      "monitoringCount": 0,
+      "serverName": "TESTSRV2",
+      "netName": "Synthetic VHF Net",
+      "frequency": "146.68",
+      "frequencyMHz": 146.68,
+      "band": "2m",
+      "adifBand": "2m",
+      "mode": "FM",
+      "openedAt": "2026-12-24T22:30:00Z",
+      "displayName": "Synthetic VHF Net"
+    }
+  ]
+}
