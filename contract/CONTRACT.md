@@ -92,7 +92,7 @@ If the user appears more than once, use the occurrence that gives the most urgen
 Maidenhead locator, 4 or 6 characters, case-insensitive. Invalid or empty grid: no distance. Distance is the great-circle distance on a sphere of radius 6371.0088 km, from the centre of each grid square. Bearing is the initial great-circle bearing in degrees true, 0-359. Miles = km × 0.621371.
 
 Reference values (for tests):
-- JO22 (centre 5.0417 E, 52.5208 N) to JO62 (35.0417 E, 52.5208 N): about 2043 km, bearing about 86°.
+- JO22 (centre 5 E, 52.5 N) to JO62 (13 E, 52.5 N): about 541 km, bearing about 87°.
 - FN31 to FN31: 0 km.
 
 Compute exact expected values independently (not from the implementation under test).
